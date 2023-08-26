@@ -10,4 +10,3 @@ To Do App for Managing your Tasks.
 ![Simulator Screen Shot - iPhone 14 Pro - 2023-08-26 at 21 34 27](https://github.com/ratRaceParticipant/toDoAppSwift/assets/114292201/63dbbc09-d50e-48ac-86fc-f1f917bbcc28)
 ![Simulator Screen Shot - iPhone 14 Pro - 2023-08-26 at 21 34 53](https://github.com/ratRaceParticipant/toDoAppSwift/assets/114292201/ea878b37-1f80-4b59-aac2-053ea27e8ebe)
 ![Simulator Screen Shot - iPhone 14 Pro - 2023-08-26 at 21 34 57](https://github.com/ratRaceParticipant/toDoAppSwift/assets/114292201/55684f7e-9e87-4dad-a844-65dc8dd15847)
-`
